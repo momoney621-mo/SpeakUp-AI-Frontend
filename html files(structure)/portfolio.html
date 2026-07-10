@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SpeakUp AI | Portfolio</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css files(Design)/style.css">
+
+    <!-- Portfolio CSS -->
+    <link rel="stylesheet" href="../css files(Design)/portfolio.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-microphone"></i>
+
+            <h2>SpeakUp AI</h2>
+
+        </div>
+
+        <nav>
+
+            <a href="index.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                Home
+
+            </a>
+
+            <a href="practice.html">
+
+                <i class="fa-solid fa-video"></i>
+
+                Practice
+
+            </a>
+
+            <a class="active" href="portfolio.html">
+
+                <i class="fa-solid fa-folder"></i>
+
+                Portfolio
+
+            </a>
+
+            <a href="community.html">
+
+                <i class="fa-solid fa-users"></i>
+
+                Community
+
+            </a>
+
+            <a href="progress.html">
+
+                <i class="fa-solid fa-user"></i>
+
+                Progress
+
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main class="main">
+
+        <!-- Header -->
+
+        <section class="portfolio-header">
+
+            <span class="badge">
+
+                Your Speaking Journey
+
+            </span>
+
+            <h1>
+
+                My Portfolio
+
+            </h1>
+
+            <p>
+
+                Every speech you've recorded is stored here. Replay speeches,
+                view AI feedback, and monitor your speaking improvement over time.
+
+            </p>
+
+        </section>
+
+        <!-- =====================================
+             PORTFOLIO STATS
+        ====================================== -->
+
+        <section class="portfolio-stats">
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-video"></i>
+
+                <h2>12</h2>
+
+                <p>Total Speeches</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-star"></i>
+
+                <h2>89</h2>
+
+                <p>Average Score</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-fire"></i>
+
+                <h2>7</h2>
+
+                <p>Practice Streak</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-trophy"></i>
+
+                <h2>3</h2>
+
+                <p>Achievements</p>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             TOOLBAR
+        ====================================== -->
+
+        <section class="portfolio-toolbar">
+
+            <div class="toolbar-left">
+
+                <select id="portfolioFilter">
+
+                    <option value="all">
+
+                        All Speeches
+
+                    </option>
+
+                    <option value="public">
+
+                        Public
+
+                    </option>
+
+                    <option value="private">
+
+                        Private
+
+                    </option>
+
+                    <option value="persuasive">
+
+                        Persuasive
+
+                    </option>
+
+                    <option value="informative">
+
+                        Informative
+
+                    </option>
+
+                    <option value="impromptu">
+
+                        Impromptu
+
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="toolbar-right">
+
+                <div class="search-box">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="speechSearch"
+                        placeholder="Search speeches...">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+             SPEECH GRID STARTS HERE
+        ====================================== -->
+
+        <section class="portfolio-grid">
+            
+            <!-- =====================================
+                 SPEECH CARD 1
+            ====================================== -->
+
+            <div class="speech-card">
+
+                <div class="speech-thumbnail">
+
+                    <video poster="../assets/images/thumbnails/storytelling.jpg"></video>
+
+                    <div class="play-overlay">
+
+                        <i class="fa-solid fa-play"></i>
+
+                    </div>
+
+                    <span class="visibility public">
+
+                        <i class="fa-solid fa-earth-americas"></i>
+
+                        Public
+
+                    </span>
+
+                </div>
+
+                <div class="speech-content">
+
+                    <h3>The Art of Storytelling</h3>
+
+                    <span class="speech-type demonstration">
+
+                        Demonstration Speech
+
+                    </span>
+
+                    <div class="overall-score">
+
+                        <p>Overall Speech Score</p>
+
+                        <h2>89<span>/100</span></h2>
+
+                    </div>
+
+                    <div class="speech-footer">
+
+                        <span>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            Jul 8, 2026
+
+                        </span>
+
+                        <button class="analysis-btn">
+
+                            View Analysis
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 SPEECH CARD 2
+            ====================================== -->
+
+            <div class="speech-card">
+
+                <div class="speech-thumbnail">
+
+                    <video poster="../assets/images/thumbnails/failure.jpg"></video>
+
+                    <div class="play-overlay">
+
+                        <i class="fa-solid fa-play"></i>
+
+                    </div>
+
+                    <span class="visibility public">
+
+                        <i class="fa-solid fa-earth-americas"></i>
+
+                        Public
+
+                    </span>
+
+                </div>
+
+                <div class="speech-content">
+
+                    <h3>Why Failure Is Your Greatest Teacher</h3>
+
+                    <span class="speech-type motivational">
+
+                        Motivational Speech
+
+                    </span>
+
+                    <div class="overall-score">
+
+                        <p>Overall Speech Score</p>
+
+                        <h2>85<span>/100</span></h2>
+
+                    </div>
+
+                    <div class="speech-footer">
+
+                        <span>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            Jul 7, 2026
+
+                        </span>
+
+                        <button class="analysis-btn">
+
+                            View Analysis
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 SPEECH CARD 3
+            ====================================== -->
+
+            <div class="speech-card">
+
+                <div class="speech-thumbnail">
+
+                    <video poster="../assets/images/thumbnails/memory.jpg"></video>
+
+                    <div class="play-overlay">
+
+                        <i class="fa-solid fa-play"></i>
+
+                    </div>
+
+                    <span class="visibility private">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        Private
+
+                    </span>
+
+                </div>
+
+                <div class="speech-content">
+
+                    <h3>How Memory Shapes Who We Are</h3>
+
+                    <span class="speech-type informative">
+
+                        Informative Speech
+
+                    </span>
+
+                    <div class="overall-score">
+
+                        <p>Overall Speech Score</p>
+
+                        <h2>78<span>/100</span></h2>
+
+                    </div>
+
+                    <div class="speech-footer">
+
+                        <span>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            Jul 6, 2026
+
+                        </span>
+
+                        <button class="analysis-btn">
+
+                            View Analysis
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 SPEECH CARD 4
+            ====================================== -->
+
+            <div class="speech-card">
+
+                <div class="speech-thumbnail">
+
+                    <video poster="../assets/images/thumbnails/unknown.jpg"></video>
+
+                    <div class="play-overlay">
+
+                        <i class="fa-solid fa-play"></i>
+
+                    </div>
+
+                    <span class="visibility public">
+
+                        <i class="fa-solid fa-earth-americas"></i>
+
+                        Public
+
+                    </span>
+
+                </div>
+
+                <div class="speech-content">
+
+                    <h3>Embracing the Unknown</h3>
+
+                    <span class="speech-type ted">
+
+                        TED-Style Talk
+
+                    </span>
+
+                    <div class="overall-score">
+
+                        <p>Overall Speech Score</p>
+
+                        <h2>92<span>/100</span></h2>
+
+                    </div>
+
+                    <div class="speech-footer">
+
+                        <span>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            Jul 5, 2026
+
+                        </span>
+
+                        <button class="analysis-btn">
+
+                            View Analysis
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =====================================
+                 SPEECH CARD 5
+            ====================================== -->
+
+            <div class="speech-card">
+
+                <div class="speech-thumbnail">
+
+                    <video poster="../assets/images/thumbnails/energy.jpg"></video>
+
+                    <div class="play-overlay">
+
+                        <i class="fa-solid fa-play"></i>
+
+                    </div>
+
+                    <span class="visibility public">
+
+                        <i class="fa-solid fa-earth-americas"></i>
+
+                        Public
+
+                    </span>
+
+                </div>
+
+                <div class="speech-content">
+
+                    <h3>The Future of Renewable Energy</h3>
+
+                    <span class="speech-type persuasive">
+
+                        Persuasive Speech
+
+                    </span>
+
+                    <div class="overall-score">
+
+                        <p>Overall Speech Score</p>
+
+                        <h2>87<span>/100</span></h2>
+
+                    </div>
+
+                    <div class="speech-footer">
+
+                        <span>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            Jul 4, 2026
+
+                        </span>
+
+                        <button class="analysis-btn">
+
+                            View Analysis
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- Portfolio JavaScript -->
+
+<script src="../js files (Functionality)/portfolio.js"></script>
+
+</body>
+
+</html>
